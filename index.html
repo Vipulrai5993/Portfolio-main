@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vipul Rai - Software Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">VR</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-social">
+                <a href="https://www.linkedin.com/in/vipulrai9696" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:raiv5993@gmail.com" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- 3D Animated Background -->
+        <div class="hero-3d-background">
+            <!-- Layer 1: Rotating Wireframe Cubes -->
+            <div class="wireframe-layer">
+                <div class="wireframe-cube wireframe-cube-1"></div>
+                <div class="wireframe-cube wireframe-cube-2"></div>
+                <div class="wireframe-cube wireframe-cube-3"></div>
+            </div>
+            
+            <!-- Layer 2: Floating Geometric Shapes -->
+            <div class="geometric-layer">
+                <div class="geometric-shape triangle-1"></div>
+                <div class="geometric-shape hexagon-1"></div>
+                <div class="geometric-shape sphere-1"></div>
+                <div class="geometric-shape pyramid-1"></div>
+                <div class="geometric-shape triangle-2"></div>
+                <div class="geometric-shape hexagon-2"></div>
+            </div>
+            
+            <!-- Layer 3: Particle System -->
+            <div class="particle-layer">
+                <div class="particle particle-1"></div>
+                <div class="particle particle-2"></div>
+                <div class="particle particle-3"></div>
+                <div class="particle particle-4"></div>
+                <div class="particle particle-5"></div>
+                <div class="particle particle-6"></div>
+                <div class="particle particle-7"></div>
+                <div class="particle particle-8"></div>
+                <div class="particle particle-9"></div>
+                <div class="particle particle-10"></div>
+                <div class="particle particle-11"></div>
+                <div class="particle particle-12"></div>
+            </div>
+            
+            <!-- Layer 4: 3D Grid Overlay -->
+            <div class="grid-layer">
+                <div class="grid-lines horizontal"></div>
+                <div class="grid-lines vertical"></div>
+                <div class="grid-perspective"></div>
+            </div>
+            
+            <!-- Layer 5: Color Morphing Gradients -->
+            <div class="gradient-layer">
+                <div class="gradient-blob blob-1"></div>
+                <div class="gradient-blob blob-2"></div>
+                <div class="gradient-blob blob-3"></div>
+            </div>
+            
+            <!-- Layer 6: Floating Code Snippets -->
+            <div class="code-snippets-layer">
+                <div class="code-snippet code-1">console.log('Hello World');</div>
+                <div class="code-snippet code-2">print('Welcome to my portfolio');</div>
+                <div class="code-snippet code-3">function main() { return success; }</div>
+                <div class="code-snippet code-4">const developer = 'Vipul Rai';</div>
+                <div class="code-snippet code-5">import React from 'react';</div>
+                <div class="code-snippet code-6">SELECT * FROM achievements;</div>
+                <div class="code-snippet code-7">git commit -m 'Portfolio complete';</div>
+                <div class="code-snippet code-8">npm run build</div>
+                <div class="code-snippet code-9">javac Portfolio.java</div>
+                <div class="code-snippet code-10">return 'Hire me!';</div>
+                <div class="code-snippet code-11">if(impressed) { contact(); }</div>
+                <div class="code-snippet code-12">while(coding) { innovate(); }</div>
+                <div class="code-snippet code-13">Database.connect();</div>
+                <div class="code-snippet code-14">API.get('/projects');</div>
+                <div class="code-snippet code-15">&lt;Component /&gt;</div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-name">VIPUL RAI</h1>
+                <div class="hero-title">
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary btn-animated">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline btn-animated">
+                        <span>Get In Touch</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title animated-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-summary typewriter-text">Software Developer with hands-on experience in building scalable web applications and interactive front-ends. Proficient in Core Java, OOP concepts, Collections, JDBC, and database<br/> integration with MySQL and MongoDB. Skilled in creating responsive and user-friendly interfaces using React.js, JavaScript, HTML, and CSS.</p>
+                    
+                    <div class="achievements">
+                        <h3 class="slide-in-left">Key Achievements</h3>
+                        <div class="achievement-cards">
+                            <div class="achievement-card slide-in-up" data-delay="100">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <p>Developed real-world clones and applications using full-stack technologies</p>
+                            </div>
+                            <div class="achievement-card slide-in-up" data-delay="200">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <p>Demonstrated ability to learn and implement technologies quickly</p>
+                            </div>
+                            <div class="achievement-card slide-in-up" data-delay="300">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <p>Strong foundation in algorithms and data structures with practical Java applications</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-container">
+                        <div class="stat-item bounce-in" data-delay="200">
+                            <div class="stat-number" data-target="2">0</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                       
+                    
+                        <div class="stat-item bounce-in" data-delay="200">
+                            <div class="stat-number" data-target="3">0</div>
+                            <div class="stat-label">Certifications</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="education-timeline">
+                    <h3 class="slide-in-right">Education Journey</h3>
+                    <div class="timeline">
+                        <div class="timeline-item fade-in-timeline" data-delay="200">
+                            <div class="timeline-date">2025</div>
+                            <div class="timeline-content">
+                                <div class="timeline-marker"></div>
+                                <h4>Bachelor of Technology: Computer Science & Engineering</h4>
+                                <p>Babu Banarasi Das University, Lucknow, India</p>
+                                <span class="status current pulse">Current</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item fade-in-timeline" data-delay="400">
+                            <div class="timeline-date">2020</div>
+                            <div class="timeline-content">
+                                <div class="timeline-marker"></div>
+                                <h4>Intermediate</h4>
+                                <p>Sunbeam English School Bhagwanpur, Varanasi, India</p>
+                                <span class="status completed">Completed</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item fade-in-timeline" data-delay="600">
+                            <div class="timeline-date">2018</div>
+                            <div class="timeline-content">
+                                <div class="timeline-marker"></div>
+                                <h4>Secondary School</h4>
+                                <p>Sunbeam English Bhagwanpur, Varanasi, India</p>
+                                <span class="status completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="location-info">
+                <div class="location-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Located in Noida, UP</span>
+                </div>
+            </div>
+            
+            <div class="certifications">
+                <h3 class="slide-in-up">Certifications & Training</h3>
+                <div class="certification-badges">
+                    <a href="https://www.udemy.com/certificate/UC-2f5e55b7-cae8-4fd2-b422-911fd611be11/" target="_blank" class="cert-badge flip-in" data-delay="100">
+                        <i class="fas fa-certificate"></i>
+                        <span>Full Stack Web Development Bootcamp</span>
+                        <div class="cert-glow"></div>
+                    </a>
+                    <a href="https://www.udemy.com/certificate/UC-6b35955d-045a-441f-834a-53f19a882abe/" target="_blank" class="cert-badge flip-in" data-delay="200">
+                        <i class="fas fa-certificate"></i>
+                        <span>Java Masterclass</span>
+                        <div class="cert-glow"></div>
+                    </a>
+                    <div class="cert-badge flip-in" data-delay="300">
+                        <i class="fas fa-certificate"></i>
+                        <span>MERN Stack & DSA Industrial Training</span>
+                        <div class="cert-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title animated-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category flip-card" data-delay="100">
+                    <div class="skill-category-inner">
+                        <div class="skill-category-front">
+                            <h3>Programming Languages</h3>
+                            <div class="category-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                        </div>
+                        <div class="skill-category-back">
+                            <div class="skill-items">
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">Java</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85%"></div>
+                                        <div class="skill-glow"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">JavaScript</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="90%"></div>
+                                        <div class="skill-glow"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">HTML/CSS</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="95%"></div>
+                                        <div class="skill-glow"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category flip-card" data-delay="200">
+                    <div class="skill-category-inner">
+                        <div class="skill-category-front">
+                            <h3>Frameworks & Libraries</h3>
+                            <div class="category-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                        </div>
+                        <div class="skill-category-back">
+                            <div class="skill-items">
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">React.js</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85%"></div>
+                                        <div class="skill-glow"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">Node.js</span>
+                                        <span class="skill-percentage">75%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="75%"></div>
+                                        <div class="skill-glow"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">Tailwind CSS</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="80%"></div>
+                                        <div class="skill-glow"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category flip-card" data-delay="300">
+                    <div class="skill-category-inner">
+                        <div class="skill-category-front">
+                            <h3>Databases & Tools</h3>
+                            <div class="category-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                        </div>
+                        <div class="skill-category-back">
+                            <div class="skill-items">
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">MongoDB</span>
+                                        <span class="skill-percentage">70%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="70%"></div>
+                                        <div class="skill-glow"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">MySQL</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="80%"></div>
+                                        <div class="skill-glow"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">Git/GitHub</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85%"></div>
+                                        <div class="skill-glow"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="floating-tech-icons">
+                <div class="tech-icon icon-1"><i class="fab fa-java"></i></div>
+                <div class="tech-icon icon-2"><i class="fab fa-js"></i></div>
+                <div class="tech-icon icon-3"><i class="fab fa-react"></i></div>
+                <div class="tech-icon icon-4"><i class="fab fa-node-js"></i></div>
+                <div class="tech-icon icon-5"><i class="fas fa-database"></i></div>
+                <div class="tech-icon icon-6"><i class="fab fa-git-alt"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title animated-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card project-morphing" data-delay="100">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>Netflix Clone</h4>
+                                <p>Streaming Platform UI</p>
+                            </div>
+                        </div>
+                        <div class="project-background-pattern pattern-1"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Netflix Clone</h3>
+                        <p>Designed and developed a fully functional video streaming frontend inspired by Netflix UI. Integrated Firebase authentication and dynamic routing with React Router.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag animate-tag" data-delay="100">React.js</span>
+                            <span class="tech-tag animate-tag" data-delay="150">Node.js</span>
+                            <span class="tech-tag animate-tag" data-delay="200">Express.js</span>
+                            <span class="tech-tag animate-tag" data-delay="250">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link demo-link pulse-button">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                            <a href="#" class="project-link github-link">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card project-morphing" data-delay="200">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-signature"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>Signature Matching</h4>
+                                <p>Image Processing Application</p>
+                            </div>
+                        </div>
+                        <div class="project-background-pattern pattern-2"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Signature Matching Software</h3>
+                        <p>Built a GUI-based desktop application for comparing digital signature patterns. Implemented image processing algorithms to extract and match contours.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag animate-tag" data-delay="100">Java</span>
+                            <span class="tech-tag animate-tag" data-delay="150">OpenCV</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link demo-link pulse-button">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                            <a href="#" class="project-link github-link">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card project-morphing" data-delay="300">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>Hospital Management</h4>
+                                <p>Patient & Appointment System</p>
+                            </div>
+                        </div>
+                        <div class="project-background-pattern pattern-3"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Hospital Management System</h3>
+                        <p>Developed a desktop application for managing patients, doctors, and appointments. Designed intuitive GUI for appointment scheduling and patient tracking.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag animate-tag" data-delay="100">Java</span>
+                            <span class="tech-tag animate-tag" data-delay="150">MySQL</span>
+                            <span class="tech-tag animate-tag" data-delay="200">JDBC</span>
+                            <span class="tech-tag animate-tag" data-delay="250">JavaFX</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link demo-link pulse-button">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                            <a href="#" class="project-link github-link">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title animated-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="slide-in-left">Let's Connect</h3>
+                    <p class="typewriter-text" data-delay="500">I'm always interested in discussing new opportunities and collaborating on exciting projects.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item floating-contact" data-delay="100">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">raiv5993@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item floating-contact" data-delay="200">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">9696750014</span>
+                            </div>
+                        </div>
+                        <div class="contact-item floating-contact" data-delay="300">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Noida, UP 201301</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <a href="https://www.linkedin.com/in/vipulrai9696" target="_blank" class="social-link bounce-social" data-delay="100">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com" target="_blank" class="social-link bounce-social" data-delay="200">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:raiv5993@gmail.com" class="social-link bounce-social" data-delay="300">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contact-form" class="animated-form">
+                        <div class="form-group floating-label" data-delay="100">
+                            <input type="text" name="name" class="form-control" placeholder=" " required>
+                            <label>Your Name</label>
+                            <div class="form-highlight"></div>
+                        </div>
+                        <div class="form-group floating-label" data-delay="200">
+                            <input type="email" name="email" class="form-control" placeholder=" " required>
+                            <label>Your Email</label>
+                            <div class="form-highlight"></div>
+                        </div>
+                        <div class="form-group floating-label" data-delay="300">
+                            <input type="text" name="subject" class="form-control" placeholder=" " required>
+                            <label>Subject</label>
+                            <div class="form-highlight"></div>
+                        </div>
+                        <div class="form-group floating-label" data-delay="400">
+                            <textarea name="message" class="form-control" rows="5" placeholder=" " required></textarea>
+                            <label>Your Message</label>
+                            <div class="form-highlight"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full-width btn-submit morphing-button" data-delay="500">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading hidden">
+                                <i class="fas fa-spinner fa-spin"></i>
+                                Sending...
+                            </span>
+                            <div class="button-background"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Background Particles for Contact Section -->
+            <div class="contact-particles">
+                <div class="contact-particle particle-1"></div>
+                <div class="contact-particle particle-2"></div>
+                <div class="contact-particle particle-3"></div>
+                <div class="contact-particle particle-4"></div>
+                <div class="contact-particle particle-5"></div>
+                <div class="contact-particle particle-6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Vipul Rai. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
